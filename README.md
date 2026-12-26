@@ -1,11 +1,21 @@
-<div align="center">
+# أغيلاس (Aghilas) — قارئ روايات الويب
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+قارئ روايات ويب عربي (`RTL`) بواجهة مستوحاة من **IReader Android Material 3**، مع أيقونة أسد أطلس، دعم استيراد وتصدير **EPUB / TXT / MD**، مستودعات روايات، تصنيفات مخصصة، خطوط وسمات مخصصة، قراءة صوتية (TTS)، وتخزين محلي بالكامل بدون أي مفاتيح API.
 
-  <h1>Built with AI Studio</h2>
+## التشغيل محلياً
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+يعمل التطبيق على المنفذ `3000`.
 
-</div>
+## بناء ملف Android APK عبر GitHub Actions
+
+التطبيق يعمل الآن بشكل مستقل دون حاجة لأي API أو خادم ترجمة خارجي!
+
+1. من مستودعك على GitHub افتح تبويب **Actions**.
+2. اختر **Build Aghilas Android APK**.
+3. اضغط **Run workflow** مباشرةً (اترك `app_url` فارغاً ليتم دمج التطبيق بالكامل داخل ملف الـ APK للعمل بدون إنترنت).
+4. بعد انتهاء البناء، حمّل ملف `aghilas-android-debug-apk` من قسم **Artifacts**.

@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Readex Pro", system-ui, -apple-system, sans-serif;
+  --font-literary: "Amiri", "Traditional Arabic", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #f8f9fc;
+    color: #0f172a;
+    margin: 0;
+  }
+
+  html.dark body {
+    background-color: #0b0d12;
+    color: #eceef4;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ireader-accent, #8ab4f8);
+    outline-offset: 2px;
+  }
+}
+
+:root {
+  --ireader-accent: #2563eb;
+  --ireader-accent-soft: rgba(37, 99, 235, 0.14);
+  --ireader-on-accent: #ffffff;
+}
+
+html.dark {
+  --ireader-accent: #8ab4f8;
+  --ireader-accent-soft: rgba(138, 180, 248, 0.2);
+  --ireader-on-accent: #0b1020;
+}
+
+html[data-accent='emerald'] { --ireader-accent: #059669; --ireader-accent-soft: rgba(5, 150, 105, 0.14); --ireader-on-accent: #ffffff; }
+html.dark[data-accent='emerald'] { --ireader-accent: #34d399; --ireader-accent-soft: rgba(52, 211, 153, 0.2); --ireader-on-accent: #042117; }
+
+html[data-accent='gold'] { --ireader-accent: #b45309; --ireader-accent-soft: rgba(180, 83, 9, 0.14); --ireader-on-accent: #ffffff; }
+html.dark[data-accent='gold'] { --ireader-accent: #fbbf24; --ireader-accent-soft: rgba(251, 191, 36, 0.2); --ireader-on-accent: #1c1202; }
+
+html[data-accent='lavender'] { --ireader-accent: #7c3aed; --ireader-accent-soft: rgba(124, 58, 237, 0.14); --ireader-on-accent: #ffffff; }
+html.dark[data-accent='lavender'] { --ireader-accent: #c084fc; --ireader-accent-soft: rgba(192, 132, 252, 0.2); --ireader-on-accent: #180828; }
+
+html[data-accent='crimson'] { --ireader-accent: #be123c; --ireader-accent-soft: rgba(190, 18, 60, 0.14); --ireader-on-accent: #ffffff; }
+html.dark[data-accent='crimson'] { --ireader-accent: #fb7185; --ireader-accent-soft: rgba(251, 113, 133, 0.2); --ireader-on-accent: #24050c; }
+
+.font-literary {
+  font-family: var(--font-literary);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Refined scrollbars for long chapter editors and readers */
+.midad-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.midad-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.midad-scroll::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.28);
+  border-radius: 3px;
+}
+
+.midad-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

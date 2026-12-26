@@ -1,0 +1,6 @@
+{
+  "name": "مِدَاد — API ترجمة روايات الويب",
+  "description": "قارئ روايات ويب عربي بواجهة IReader، يدعم استيراد وتصدير EPUB/TXT، المستودعات المفتوحة، الخطوط والسمات المخصصة، والتصنيفات المرنة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

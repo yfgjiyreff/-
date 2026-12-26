@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "أغيلاس — قارئ روايات الويب",
+  "short_name": "أغيلاس",
+  "description": "قارئ روايات ويب عربي بواجهة IReader، مع مستودعات مفتوحة، استيراد وتصدير EPUB، خطوط وسمات مخصصة، وتصنيفات مرنة.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "rtl",
+  "lang": "ar",
+  "theme_color": "#0c1622",
+  "background_color": "#0c1622",
+  "categories": ["books", "entertainment", "utilities"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
